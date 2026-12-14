@@ -1,0 +1,17 @@
+{
+  "name": "SIMPEG Sulsel — Kepegawaian ATR/BPN Sulawesi Selatan",
+  "short_name": "SIMPEG Sulsel",
+  "description": "Data pegawai, DUK, pengingat tenggat, dan cuti online Kanwil ATR/BPN Sulawesi Selatan.",
+  "start_url": "./index.html#/dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#E6F4F1",
+  "theme_color": "#1F2228",
+  "orientation": "any",
+  "lang": "id",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
